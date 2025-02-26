@@ -1,5 +1,3 @@
-## Deleting Your Sensibill Spend Manager Account
-
 In order to delete your Sensibill Spend Manager account, please send an email to _sensibill.prodsupport@q2.com_.
 Use the email subject "Delete Beta App Spend Manager Account", and in your email body, state your email address (your username for the Spend Manager app).
 
